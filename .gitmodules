@@ -1,0 +1,6 @@
+[submodule "daycare-backend"]
+	path = daycare-backend
+	url = https://github.com/wb21cs/daycare-backend
+[submodule "daycare-front"]
+	path = daycare-front
+	url = https://github.com/wb21cs/daycare-front
